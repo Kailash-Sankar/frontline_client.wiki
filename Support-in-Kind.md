@@ -1,4 +1,4 @@
-## SUPPORT IN KIND
+## Support in Kind
 
 The 'support in kind ' button is present on the homepage from where the users can donate medical equipment like 
 Medical equipment such as PPE, masks, ventilators testing kits, pulse oximeters, etc, Hospital equipment such as cots, mattresses, pillows bed sheets, blankets, and other support and Food for relief, for those in need.
